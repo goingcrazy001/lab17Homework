@@ -34,9 +34,6 @@ lab17Homework/
 │   ├── main.c
 │   ├── arrays.c
 │   └── arrays.h
-│
-├── .gitattributes
-├── .gitignore
 ├── lab17Homework.slnx
 └── README.md
 ```
