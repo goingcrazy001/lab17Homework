@@ -34,7 +34,6 @@ lab17Homework/
 │   ├── main.c
 │   ├── arrays.c
 │   └── arrays.h
-├── lab17Homework.slnx
 └── README.md
 ```
 
