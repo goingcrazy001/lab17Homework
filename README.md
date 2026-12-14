@@ -129,14 +129,22 @@ $y = 1.8x^2 - 3x + 2$
 
 ### arrays.h
 
-Заголовочный файл, содержащий объявления функций, используемых для работы с массивами:
+> Заголовочный файл, содержащий объявление функции:
+```cpp
+#ifndef ARRAYS_H
+#define ARRAYS_H
 
-- `full_elements()`
-- `calc_elements()`
-- `put_elements()`
-- `rotateRightK()`
-- `delete_k()`
-- `insert_before_max()`
+#include <stdio.h>
+
+double* full_elements(double* ptr_array, int size, double h);
+double* calc_elements(double* ptr_array, int size);
+int put_elements(double* ptr_array, int size);
+void rotateRightK(double* a, int n, int k);
+int delete_k(double* ptr_arr, int size, int k);
+int insert_before_max(double* ptr_arr, int size);
+
+#endif
+```
 
 ## Результат работы программы
 ```text
